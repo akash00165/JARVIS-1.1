@@ -112,4 +112,4 @@ flowchart TD
 
 ---
 
-**Built by Akash Angadi** · Computer Science & Engineering
+**Built by Akash Angadi**
